@@ -43,7 +43,7 @@ tokio = "1.47"
 toml = "1.1"
 tracing-subscriber = "0.3.19"
 uuid = { version = "1.17.0", features = ["v4"] }
-wgpu = "29"
+wgpu = "30"
 wsl = "0.1.0"
 
 # Tests
